@@ -1,5 +1,11 @@
 # Rapid BTC Call Sprint — Frey entry
 
+[![make.fun · u-anii-rapid-btc-call-sprint-5befcdb8](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+[![rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/testheroku000012-hub/rapid-btc-call-frey/rank.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+[![reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/testheroku000012-hub/rapid-btc-call-frey/reward.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+
+Bounty: [Rapid BTC Call Sprint on make.fun](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
+
 One-line Bitcoin price call for the make.fun bounty
 `u-anii-rapid-btc-call-sprint-5befcdb8` (Rapid BTC Call Sprint).
 
